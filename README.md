@@ -45,7 +45,7 @@ Me motiva comprender la lógica detrás del código, transformar ideas en soluci
 
 ## 03 / Proyectos destacados
 
-<a href="https://github.com/Sara-Argudo/Autoescuelas-Valencia">
+<a href="https://github.com/Sara-Argudo/Proyecto.git">
   <img src="assets/project.svg" width="100%" alt="Autoescuelas Valencia: aplicación web de gestión y reserva de prácticas con validación en tiempo real.">
 </a>
 
